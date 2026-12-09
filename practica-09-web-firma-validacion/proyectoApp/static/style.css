@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #222;
+}
+
+
+.contenedor {
+    width: 760px;
+    max-width: 90%;
+
+    background-color: white;
+
+    padding: 55px 60px;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+
+h1 {
+    margin: 0;
+
+    font-size: 38px;
+
+    color: #222;
+    font-family: "Fleur De Leah", cursive;
+}
+
+
+.subtitulo {
+    font-size: 20px;
+
+    margin-top: 25px;
+    margin-bottom: 40px;
+}
+
+
+.seleccion {
+    border: 2px dashed #287ac5;
+
+    padding: 35px;
+
+    margin-bottom: 25px;
+}
+
+
+.seleccion p:first-child {
+    font-size: 20px;
+
+    margin-top: 0;
+}
+
+
+input[type="file"] {
+    display: none;
+}
+
+
+.boton-archivo {
+    display: inline-block;
+
+    background-color: #FFD700;
+
+    color: white;
+
+    padding: 13px 25px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+}
+
+
+.boton-archivo:hover {
+    background-color: #1769b0;
+}
+
+
+#nombreArchivo {
+    font-size: 15px;
+
+    color: #666;
+
+    margin-bottom: 0;
+}
+
+
+.texto-nombre {
+    font-size: 20px;
+
+    margin-bottom: 18px;
+}
+
+
+.nombre {
+    width: 80%;
+
+    height: 50px;
+
+    padding: 10px;
+
+    font-size: 16px;
+
+    border: 1px solid #777;
+}
+
+
+.botones {
+    margin-top: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 6px;
+}
+
+
+.botones button {
+    border: none;
+
+    color: white;
+
+    padding: 14px 23px;
+
+    font-size: 16px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+}
+
+
+.btn-firmar {
+    background-color: #FF69B4;
+}
+
+
+.btn-verificar {
+    background-color: #DDA0DD;
+}
+
+
+.btn-firmar:hover {
+    background-color: #1769b0;
+}
+
+
+.btn-verificar:hover {
+    background-color: #236327;
+}
+
+
+.btn-salir {
+    display: inline-block;
+
+    margin-top: 25px;
+
+    background-color: #d32f2f;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 13px 25px;
+
+    border-radius: 7px;
+}
+
+
+.btn-salir:hover {
+    background-color: #b71c1c;
+}
+
+
+.mensaje {
+    margin-bottom: 20px;
+
+    padding: 12px;
+
+    background-color: #e8f4ff;
+
+    border: 1px solid #287ac5;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+}
